@@ -23,4 +23,5 @@ Mark items `[x]` when complete and move them to Done.
 
 ## Done
 
+- [x] [manual:2026-12-23] **Run CI jobs only when relevant files change.** No change needed: CI here is short lint or validation, so a detection job would cost as much as it skips.
 - [x] [manual:2026-08-29] **Migrate offline delivery queue to private-repository durable leases** — Replaced JSONL read/rewrite handling with leased SQLite commands, delayed retry/rejection outcomes, and idempotent legacy migration. Provider delivery remains explicitly at-least-once.
